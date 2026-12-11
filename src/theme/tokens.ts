@@ -20,8 +20,9 @@ export const tokens = defineTokens({
     night: { 700: { value: '#3D3170' } },
   },
   fonts: {
-    display: { value: "'Shantell Sans', 'Baloo 2', system-ui, sans-serif" },
-    body: { value: "'Baloo 2', system-ui, sans-serif" },
+    display: { value: "'Shantell Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" },
+    // System font: no download. San Francisco on Apple, Segoe UI on Windows, Roboto on Android.
+    body: { value: "system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" },
   },
   radii: {
     cell: { value: '12px' },
