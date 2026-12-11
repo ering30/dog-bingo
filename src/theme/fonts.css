@@ -1,0 +1,9 @@
+/* Shantell Sans 700, trimmed to the characters used in headings and buttons.
+   Regenerate with scripts/subset-display-font.py. Licence: src/assets/fonts/OFL-shantell-sans.txt */
+@font-face {
+  font-family: 'Shantell Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/shantell-sans-700-subset.woff2') format('woff2');
+}

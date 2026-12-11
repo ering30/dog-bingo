@@ -36,7 +36,7 @@ export function WinScreen({ spotted, lines, onKeepPlaying, onNewCard, headingRef
         <DisplayHeading ref={headingRef} as="h1" textStyle="display.xl" fontSize={{ base: '64px', md: '96px', lg: '104px' }} letterSpacing={{ md: '2px' }}>
           BINGO!
         </DisplayHeading>
-        <Text m={0} textStyle="body" fontSize={{ base: '20px', md: '26px' }} maxW={{ base: '280px', md: '480px' }}>
+        <Text m={0} textStyle="body" fontSize={{ base: '20px', md: '26px' }} maxW={{ base: '300px', md: '480px' }} textWrap="balance">
           Who's a good spotter? You are.
         </Text>
       </Flex>

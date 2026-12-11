@@ -1,4 +1,4 @@
-import '@fontsource/shantell-sans/latin-700.css'
+import './theme/fonts.css'
 import { ChakraProvider } from '@chakra-ui/react'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'

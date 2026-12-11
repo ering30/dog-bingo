@@ -28,6 +28,12 @@ Set in `pnpm-workspace.yaml`:
 
 CI installs from the lockfile only, runs `pnpm audit`, and uses GitHub Actions pinned to commit SHAs.
 
+## Fonts
+
+Body text uses the device's system font, so it costs nothing to load. Headings and buttons use Shantell Sans 700, trimmed to just the characters they show (about 7 KB). If you add or change text in the display font, add it to `scripts/subset-display-font.py` and re-run it (instructions are at the top of the script).
+
 ## Credits
 
 Terrier illustration: [Dog terrier](https://www.svgrepo.com/svg/452959/dog-terrier/) by [vectordoodle](https://vectordoodle.gumroad.com/l/FOCLd), via SVG Repo, licensed [CC BY](https://www.svgrepo.com/page/licensing/#CC%20Attribution), recoloured.
+
+Shantell Sans: © The Shantell Sans Project Authors, [SIL Open Font License 1.1](src/assets/fonts/OFL-shantell-sans.txt).
