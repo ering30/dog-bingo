@@ -1,0 +1,10 @@
+# Supply-chain safety settings (https://pnpm.io/supply-chain-security)
+
+# Only install package versions published at least 7 days ago (in minutes).
+minimumReleaseAge: 10080
+
+# Never run dependency install/postinstall scripts.
+ignoreScripts: true
+
+# Fail the install if a dependency wants to run a build script that isn't allowed.
+strictDepBuilds: true
