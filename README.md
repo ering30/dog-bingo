@@ -2,6 +2,8 @@
 
 Spot dogs on your walk, first line wins! A mobile-first 5×5 bingo card of dogs to spot, built with React, Vite and Chakra UI.
 
+**Play it at [dogbingo.online](https://dogbingo.online).**
+
 Your card and marks are saved in the browser, so a refresh or a closed tab mid-walk doesn't lose your game.
 
 ## Running it
@@ -14,10 +16,14 @@ pnpm install
 pnpm dev          # dev server
 pnpm test         # tests in watch mode
 pnpm build        # production build
-pnpm preview      # serve the build at /dog-bingo/
+pnpm preview      # serve the production build locally
 ```
 
 To try it on a phone on the same Wi-Fi: `pnpm build && pnpm preview --host`.
+
+## Deploying
+
+Every merge to `main` runs `.github/workflows/deploy.yml`, which repeats the CI checks and publishes `dist` to GitHub Pages at the custom domain `dogbingo.online` (set in Settings → Pages; no `CNAME` file is needed with an Actions deploy). The site is built for the domain root; set the `VITE_BASE` repository variable to change that.
 
 ## Supply-chain safety
 

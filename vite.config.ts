@@ -4,8 +4,8 @@ import react, { reactCompilerPreset } from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  // '/dog-bingo/' on github.io; set VITE_BASE to '/' once a custom domain is live.
-  base: process.env.VITE_BASE ?? '/dog-bingo/',
+  // Served from the root of https://dogbingo.online. Set VITE_BASE to override (e.g. '/dog-bingo/').
+  base: process.env.VITE_BASE ?? '/',
   plugins: [react(), babel({ presets: [reactCompilerPreset()] })],
   test: {
     environment: 'jsdom',

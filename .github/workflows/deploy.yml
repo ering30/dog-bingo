@@ -1,9 +1,9 @@
 name: Deploy to GitHub Pages
 
-# Manual-only until the repo goes public. At go-live, add:
-#   push:
-#     branches: [main]
+# Deploys every merge to main, and can also be run by hand.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -19,7 +19,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      VITE_BASE: ${{ vars.VITE_BASE || '/dog-bingo/' }}
+      VITE_BASE: ${{ vars.VITE_BASE || '/' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
